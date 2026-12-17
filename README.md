@@ -89,7 +89,7 @@ quebrar, numa tarde, explicado em uma página.
 
 ## O que eu aprendi
 - Criar agentes de IA com papéis e conhecimentos específicos em cada segmento, e designar as tarefas a cada um deles como a revisão de arquitetura de uma solução existente em que não temos a documentação e é repleta de falhas e vulnerabilidades.
-- Estabelecer critérios de segurança para que os Agentes de IA não mudanças no ambiente, como a instrução de serem somente leitura e a utilização do hook que é executado sempre antes de qualquer ação pelo Agente para restringir algumas ações.
+- Estabelecer critérios de segurança para que os Agentes de IA não façam mudanças no ambiente, como a instrução de serem somente leitura e a utilização do hook que é executado sempre antes de qualquer ação pelo Agente para restringir algumas ações.
 - O poder e a facilidade em conseguir pelo Agente de IA um levantamento resumido e detalhado de riscos no ambiente, e estimativa de custos que a plataforma atual estará gerando.
 
 ## Tecnologias
